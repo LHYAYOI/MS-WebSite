@@ -20,6 +20,7 @@
       navConcept: 'コンセプト',
       navWorld: '世界観',
       navHowto: 'あそびかた',
+      teamName: 'チーム419',
       heroEyebrow: '国際宇宙図書館・新作絵本アトラクション「くらいおうちへようこそ」',
       heroTitleSub: 'ONCE UPON A RIDE',
       heroTitleMain:
@@ -82,6 +83,7 @@
       navConcept: 'Concept',
       navWorld: 'World',
       navHowto: 'How to Play',
+      teamName: 'Team 419',
       heroEyebrow: 'International Space Library — New Picture-Book Ride "Welcome to the Dark House"',
       heroTitleSub: 'わんすあぽんあライド',
       heroTitleMain:
@@ -145,6 +147,7 @@
       navConcept: 'Conceito',
       navWorld: 'Mundo',
       navHowto: 'Como Jogar',
+      teamName: 'Equipe 419',
       heroEyebrow: 'Biblioteca Espacial Internacional — Nova Atração "Bem-vindos à Casa Escura"',
       heroTitleSub: 'わんすあぽんあライド',
       heroTitleMain:
