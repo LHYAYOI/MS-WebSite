@@ -23,9 +23,14 @@
       </button>
 
       <nav class="site-nav" id="siteNav" aria-label="メインナビゲーション">
-        <a href="#concept">コンセプト</a>
-        <a href="#world">世界観</a>
-        <a href="#howto">あそびかた</a>
+        <a href="#concept" data-i18n="navConcept">コンセプト</a>
+        <a href="#world" data-i18n="navWorld">世界観</a>
+        <a href="#howto" data-i18n="navHowto">あそびかた</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="ja" aria-pressed="true">JP</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
       </nav>
     </div>
   </header>
@@ -42,29 +47,29 @@
       <div class="hero-content container">
         <div class="hero-eyebrow">
           <span class="spark-dot">✦</span>
-          国際宇宙図書館・新作絵本アトラクション「くらいおうちへようこそ」
+          <span data-i18n="heroEyebrow">国際宇宙図書館・新作絵本アトラクション「くらいおうちへようこそ」</span>
           <span class="spark-dot">✦</span>
         </div>
 
         <h1 class="hero-title">
-          <span class="hero-title-en">ONCE UPON A RIDE</span>
-          <span class="hero-title-jp"><span class="logo-c1">わ</span><span class="logo-c2">ん</span><span class="logo-c3">す</span><span class="logo-c4">あ</span><span class="logo-c5">ぽ</span><span class="logo-c6">ん</span><span class="logo-c7">あ</span><span class="logo-ride">ライド</span></span>
+          <span class="hero-title-en" data-i18n="heroTitleSub">ONCE UPON A RIDE</span>
+          <span class="hero-title-jp" data-i18n-html="heroTitleMain"><span class="logo-c1">わ</span><span class="logo-c2">ん</span><span class="logo-c3">す</span><span class="logo-c4">あ</span><span class="logo-c5">ぽ</span><span class="logo-c6">ん</span><span class="logo-c7">あ</span><span class="logo-ride">ライド</span></span>
         </h1>
 
         <p class="hero-catch">
-          <span class="catch-ribbon">タブレットで <strong>魔導書</strong>っぽいこと<strong>全部</strong>やる!!</span>
+          <span class="catch-ribbon" data-i18n-html="heroCatch">タブレットで <strong>魔導書</strong>っぽいこと<strong>全部</strong>やる!!</span>
         </p>
 
-        <p class="hero-lead">
+        <p class="hero-lead" data-i18n-html="heroLead">
           絵本型ライドに乗って、ふしぎなオバケ屋敷へ大冒険！<br />
           手元のタブレットで<strong>文献を調べて</strong>、<strong>ルーンを描いて</strong>魔法を放つ<br class="pc-only" />
           新感覚・マルチプレイ可能な辞書引きライドアトラクション。
         </p>
 
         <div class="hero-badges">
-          <span class="badge badge-yellow">🎮 アーケード（Windows画面＋タブレット）</span>
-          <span class="badge badge-cyan">👥 マルチプレイ可能</span>
-          <span class="badge badge-purple">🏰 全年齢対象</span>
+          <span class="badge badge-yellow" data-i18n="badgePlatform">🎮 アーケード（Windows画面＋タブレット）</span>
+          <span class="badge badge-cyan" data-i18n="badgePlayers">👥 マルチプレイ可能</span>
+          <span class="badge badge-purple" data-i18n="badgeAges">🏰 全年齢対象</span>
         </div>
       </div>
     </section>
@@ -77,7 +82,7 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-kicker">CONCEPT</span>
-          <h2 class="section-title">
+          <h2 class="section-title" data-i18n-html="conceptTitle">
             <span class="title-sub">コンセプトは……</span>
             タブレットで<span class="hl-yellow">魔導書</span>っぽいこと<span class="hl-yellow">全部</span>やる!!
           </h2>
@@ -86,32 +91,38 @@
         <div class="concept-grid">
           <!-- Pillar 1 -->
           <article class="concept-card card-tilt-left reveal">
-            <div class="concept-number">体験 01</div>
-            <p class="concept-eyebrow">敵の弱点をその場で「見っけ！」</p>
-            <h3 class="concept-heading">古き良き<span class="hl-underline">攻略本</span>体験！</h3>
+            <div class="concept-number" data-i18n="exp01Badge">体験 01</div>
+            <p class="concept-eyebrow" data-i18n="exp01Eyebrow">敵の弱点をその場で「見っけ！」</p>
+            <h3 class="concept-heading" data-i18n-html="exp01Heading">古き良き<span class="hl-underline">攻略本</span>体験！</h3>
 
             <div class="concept-visual">
               <img src="assets/GhostPage.png" alt="オバケ大全 ゴーストのページ" class="concept-book-img" />
-              <img src="assets/bubbles/bubble_01_eto.png" alt="え〜と あいつは……" class="speech-bubble-img bubble-top-right" />
+              <div class="bubble-wrap speech-bubble-img bubble-top-right bubble-eto">
+                <img src="assets/bubbles/bubble_01_eto.png" data-ja-src="assets/bubbles/bubble_01_eto.png" data-blank-src="assets/bubbles/blank_01_eto.png" alt="え〜と あいつは……" />
+                <span class="bubble-text" data-i18n-html="bubbleEto" aria-hidden="true"></span>
+              </div>
             </div>
 
-            <p class="concept-desc">
+            <p class="concept-desc" data-i18n="exp01Desc">
               スクリーンに現れた不思議なオバケやギミックを見て、手元のタブレット魔導書をパラパラ検索！「こいつの弱点はこれだ！」と、その場で答えを見つけ出すワクワク感が味わえます。
             </p>
           </article>
 
           <!-- Pillar 2 -->
           <article class="concept-card card-tilt-right reveal">
-            <div class="concept-number">体験 02</div>
-            <p class="concept-eyebrow">皆一度は憧れる！</p>
-            <h3 class="concept-heading"><span class="hl-underline">本を片手に技を放つ</span>体験！</h3>
+            <div class="concept-number" data-i18n="exp02Badge">体験 02</div>
+            <p class="concept-eyebrow" data-i18n="exp02Eyebrow">皆一度は憧れる！</p>
+            <h3 class="concept-heading" data-i18n-html="exp02Heading"><span class="hl-underline">本を片手に技を放つ</span>体験！</h3>
 
             <div class="concept-visual">
               <img src="assets/WaterPage.png" alt="ジュモン大全 水をかけるのページ" class="concept-book-img" />
-              <img src="assets/bubbles/bubble_02_kurae.png" alt="この攻撃を くらえーーー！" class="speech-bubble-img bubble-top-right" />
+              <div class="bubble-wrap speech-bubble-img bubble-top-right bubble-kurae">
+                <img src="assets/bubbles/bubble_02_kurae.png" data-ja-src="assets/bubbles/bubble_02_kurae.png" data-blank-src="assets/bubbles/blank_02_kurae.png" alt="この攻撃を くらえーーー！" />
+                <span class="bubble-text" data-i18n-html="bubbleKurae" aria-hidden="true"></span>
+              </div>
             </div>
 
-            <p class="concept-desc">
+            <p class="concept-desc" data-i18n="exp02Desc">
               見つけたジュモンのページを開いて、描かれたルーンを指でなぞって詠唱＆発射！ まるで物語の魔導士になったかのように、本を片手に魔法を放つ憧れの瞬間を体験できます。
             </p>
           </article>
@@ -126,7 +137,7 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-kicker">STORY &amp; WORLD</span>
-          <h2 class="section-title">
+          <h2 class="section-title" data-i18n-html="worldTitle">
             <span class="speech-tag">国際宇宙図書館の</span><br />
             <span class="hl-yellow">ライドアトラクション</span>に乗車して<br />
             <span class="hl-cyan">絵本の世界</span>を大冒険!!
@@ -139,20 +150,20 @@
               <img src="assets/space-library.jpg" alt="宇宙に浮かぶ本の形をした超ド級巨大図書館・国際宇宙図書館" />
               <div class="frame-caption">
                 <span class="caption-badge">SPOT</span>
-                宇宙に浮かぶ超ド級巨大図書館「国際宇宙図書館」
+                <span data-i18n="worldCaption">宇宙に浮かぶ超ド級巨大図書館「国際宇宙図書館」</span>
               </div>
             </div>
           </div>
 
           <div class="world-story-card reveal">
             <div class="story-card-tape" aria-hidden="true"></div>
-            <h3 class="story-card-title">
+            <h3 class="story-card-title" data-i18n-html="worldCardTitle">
               <span class="hand-icon">☞</span> 国際宇宙図書館とは？
             </h3>
-            <p class="story-card-text">
+            <p class="story-card-text" data-i18n-html="worldCardP1">
               <strong class="text-red">本離れ解消施策</strong>を毎月展開する、宇宙に浮かぶ超ド級巨大図書館。
             </p>
-            <p class="story-card-text">
+            <p class="story-card-text" data-i18n-html="worldCardP2">
               最新の目玉企画として、絵本の中をそのまま駆け抜ける新しい絵本アトラクション<br />
               <strong class="text-red story-highlight">「くらいおうちへようこそ」</strong><br />
               がスタートし、いま銀河じゅうで好評を博している――。
@@ -169,7 +180,7 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-kicker">HOW TO PLAY</span>
-          <h2 class="section-title">
+          <h2 class="section-title" data-i18n-html="howtoTitle">
             <span class="hl-yellow">あそびかた</span> &amp; アトラクションの魅力
           </h2>
         </div>
@@ -180,11 +191,14 @@
             <div class="feature-step">POINT 01</div>
             <div class="feature-media">
               <img src="assets/ride-tunnel.jpg" alt="自動進行するライドアトラクションのレール" class="feature-bg-img" />
-              <img src="assets/bubbles/bubble_06_kansho.png" alt="少しだけ 本の世界に 干渉できるぞ！" class="feature-bubble-img" />
+              <div class="bubble-wrap feature-bubble-img bubble-kansho">
+                <img src="assets/bubbles/bubble_06_kansho.png" data-ja-src="assets/bubbles/bubble_06_kansho.png" data-blank-src="assets/bubbles/blank_06_kansho.png" alt="少しだけ 本の世界に 干渉できるぞ！" />
+                <span class="bubble-text" data-i18n-html="bubbleKansho" aria-hidden="true"></span>
+              </div>
             </div>
             <div class="feature-body">
-              <h3>コースは自動で進行！</h3>
-              <p>
+              <h3 data-i18n="point01Heading">コースは自動で進行！</h3>
+              <p data-i18n="point01Desc">
                 絵本の世界に敷かれたレールに乗って、ライドが自動で進んでいきます。ただ見るだけじゃない、目の前の仕掛けやオバケに魔法で干渉しながら進む、臨場感たっぷりのライド体験！
               </p>
             </div>
@@ -195,20 +209,20 @@
             <div class="feature-step">POINT 02</div>
             <div class="feature-media feature-media-duel">
               <div class="duel-panel duel-left">
-                <span class="duel-badge">オバケ大全</span>
+                <span class="duel-badge" data-i18n="duelBadge1">オバケ大全</span>
                 <span class="duel-emoji">🔍👻</span>
-                <p>解決の糸口を探して…</p>
+                <p data-i18n="duelText1">解決の糸口を探して…</p>
               </div>
               <div class="duel-arrow">➔</div>
               <div class="duel-panel duel-right">
-                <span class="duel-badge duel-badge-amber">ジュモン大全</span>
+                <span class="duel-badge duel-badge-amber" data-i18n="duelBadge2">ジュモン大全</span>
                 <span class="duel-emoji">✍️🔥</span>
-                <p>ルーンを描いて発射！</p>
+                <p data-i18n="duelText2">ルーンを描いて発射！</p>
               </div>
             </div>
             <div class="feature-body">
-              <h3>調べて、描いて、狙い撃つ！</h3>
-              <p>
+              <h3 data-i18n="point02Heading">調べて、描いて、狙い撃つ！</h3>
+              <p data-i18n="point02Desc">
                 「弱点は……あのページのジュモンだ！」――オバケ大全で特徴や弱点を見つけ、ジュモン大全でルーンを描いたら、放つ方向をなぞってフィールドやオバケに発射しよう！
               </p>
             </div>
@@ -219,9 +233,15 @@
             <div class="feature-step">POINT 03</div>
             <div class="feature-media feature-media-coop">
               <div class="coop-scene">
-                <img src="assets/bubbles/bubble_07_shiraberu.png" alt="僕が このカベ？を 調べる!!" class="coop-bubble-img coop-p1" />
+                <div class="bubble-wrap coop-bubble-img coop-p1 bubble-shiraberu">
+                  <img src="assets/bubbles/bubble_07_shiraberu.png" data-ja-src="assets/bubbles/bubble_07_shiraberu.png" data-blank-src="assets/bubbles/blank_07_shiraberu.png" alt="僕が このカベ？を 調べる!!" />
+                  <span class="bubble-text" data-i18n-html="bubbleShiraberu" aria-hidden="true"></span>
+                </div>
                 <div class="coop-monster" aria-hidden="true">🧱👀</div>
-                <img src="assets/bubbles/bubble_08_makasete.png" alt="オッケー！ 防壁のルーンで 守りは任せて！" class="coop-bubble-img coop-p2" />
+                <div class="bubble-wrap coop-bubble-img coop-p2 bubble-makasete">
+                  <img src="assets/bubbles/bubble_08_makasete.png" data-ja-src="assets/bubbles/bubble_08_makasete.png" data-blank-src="assets/bubbles/blank_08_makasete.png" alt="オッケー！ 防壁のルーンで 守りは任せて！" />
+                  <span class="bubble-text" data-i18n-html="bubbleMakasete" aria-hidden="true"></span>
+                </div>
               </div>
               <div class="coop-hands">
                 <span class="coop-book">📖 P1</span>
@@ -229,8 +249,8 @@
               </div>
             </div>
             <div class="feature-body">
-              <h3>敵が出たら2人で役割分担！</h3>
-              <p>
+              <h3 data-i18n="point03Heading">敵が出たら2人で役割分担！</h3>
+              <p data-i18n="point03Desc">
                 1人が文献で敵の正体や攻略法を調べ、もう1人が防壁のルーンで身を守る――！ マルチプレイだからこそ生まれる、とっさの掛け合いと協力プレイが最高に熱い！
               </p>
             </div>
@@ -239,7 +259,7 @@
 
         <div class="finale-banner reveal">
           <div class="rail-track" aria-hidden="true"></div>
-          <p class="finale-text">
+          <p class="finale-text" data-i18n-html="finaleText">
             🛤️ レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！
           </p>
           <div class="rail-track" aria-hidden="true"></div>
@@ -253,16 +273,16 @@
     <div class="footer-rail" aria-hidden="true"></div>
     <div class="container footer-inner">
       <div class="footer-brand">
-        <div class="footer-logo">📖 わんすあぽんあライド</div>
-        <p class="footer-sub">国際宇宙図書館 絵本アトラクション「くらいおうちへようこそ」</p>
+        <div class="footer-logo" data-i18n="footerLogo">📖 わんすあぽんあライド</div>
+        <p class="footer-sub" data-i18n="footerSub">国際宇宙図書館 絵本アトラクション「くらいおうちへようこそ」</p>
       </div>
       <div class="footer-links">
-        <a href="#top">トップ</a>
-        <a href="#concept">コンセプト</a>
-        <a href="#world">世界観</a>
-        <a href="#howto">あそびかた</a>
+        <a href="#top" data-i18n="footerTop">トップ</a>
+        <a href="#concept" data-i18n="navConcept">コンセプト</a>
+        <a href="#world" data-i18n="navWorld">世界観</a>
+        <a href="#howto" data-i18n="navHowto">あそびかた</a>
       </div>
-      <p class="footer-copy">© わんすあぽんあライド Project. All Rights Reserved.</p>
+      <p class="footer-copy" data-i18n="footerCopy">© わんすあぽんあライド Project. All Rights Reserved.</p>
     </div>
   </footer>
 

@@ -170,6 +170,38 @@ button {
   color: var(--yellow-pop);
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 225, 0, 0.45);
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.92rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  padding: 5px 13px;
+  border-radius: 999px;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.lang-btn:hover {
+  color: var(--yellow-pop);
+}
+
+.lang-btn.is-active {
+  background: var(--yellow-pop);
+  color: var(--ink);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
 .nav-toggle {
   display: none;
   background: rgba(255, 255, 255, 0.1);
@@ -614,6 +646,65 @@ button {
 }
 
 /* Cut-out comic speech bubble images from the pitch deck */
+.bubble-wrap {
+  position: relative;
+  pointer-events: none;
+}
+
+.bubble-wrap > img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.bubble-text {
+  display: none;
+  position: absolute;
+  inset: 0;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: #160c20;
+  line-height: 1.18;
+  word-break: keep-all;
+}
+
+html:not([lang="ja"]) .bubble-text {
+  display: flex;
+}
+
+.bubble-eto .bubble-text {
+  padding: 12% 14% 28% 12%;
+  font-size: clamp(0.72rem, 1.3vw, 0.95rem);
+  transform: rotate(4deg);
+}
+
+.bubble-kurae .bubble-text {
+  padding: 10% 14% 30% 12%;
+  font-size: clamp(0.76rem, 1.4vw, 1rem);
+  transform: rotate(-11deg);
+}
+
+.bubble-kansho .bubble-text {
+  padding: 14% 12% 28% 12%;
+  font-size: 0.72rem;
+  transform: rotate(10deg);
+}
+
+.bubble-shiraberu .bubble-text {
+  padding: 12% 14% 26% 12%;
+  font-size: 0.66rem;
+  transform: rotate(-6deg);
+}
+
+.bubble-makasete .bubble-text {
+  padding: 14% 12% 24% 12%;
+  font-size: 0.64rem;
+  transform: rotate(8deg);
+}
+
 .speech-bubble-img {
   position: absolute;
   z-index: 4;
@@ -814,7 +905,6 @@ button {
   right: 8px;
   width: 138px;
   height: auto;
-  object-fit: contain;
   pointer-events: none;
   filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.55));
 }
@@ -879,7 +969,6 @@ button {
 .coop-bubble-img {
   width: min(118px, 38%);
   height: auto;
-  object-fit: contain;
   pointer-events: none;
   filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.5));
 }
