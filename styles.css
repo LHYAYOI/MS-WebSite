@@ -21,7 +21,7 @@
   --ink-soft: #4e3d61;
   --white: #ffffff;
 
-  --font-display: 'Mochiy Pop One', 'Zen Maru Gothic', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  --font-display: 'Yusei Magic', 'Zen Maru Gothic', 'Yu Gothic UI', 'Meiryo', sans-serif;
   --font-body: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
   --font-book: 'Kaisei Decol', 'Yu Mincho', serif;
 
@@ -108,32 +108,22 @@ button {
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 10px;
 }
 
-.brand-icon {
-  font-size: 1.7rem;
-  filter: drop-shadow(0 0 8px rgba(255, 225, 0, 0.55));
+.brand-logo-img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.55));
+  transition: height 0.25s ease, transform 0.2s ease;
 }
 
-.brand-text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.15;
+.site-header.scrolled .brand-logo-img {
+  height: 44px;
 }
 
-.brand-en {
-  font-size: 0.65rem;
-  letter-spacing: 0.16em;
-  color: var(--yellow-pop);
-  font-weight: 700;
-}
-
-.brand-jp {
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  color: var(--white);
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+.brand-logo:hover .brand-logo-img {
+  transform: scale(1.04);
 }
 
 .site-nav {
@@ -448,50 +438,52 @@ button {
    ========================================================= */
 .jagged-divider {
   position: relative;
+  z-index: 2;
   height: 36px;
   width: 100%;
-  background: var(--yellow-pop);
+  background: transparent;
   overflow: hidden;
+  pointer-events: none;
 }
 
 .jagged-divider.top-purple {
-  background: var(--purple-abyss);
+  margin-bottom: -36px;
 }
 
 .jagged-divider.top-purple::before {
   content: '';
   position: absolute;
-  inset: 0;
+  inset: -1px 0 0 0;
   background: var(--yellow-pop);
-  clip-path: polygon(0 60%, 18% 12%, 44% 52%, 72% 8%, 100% 48%, 100% 100%, 0 100%);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 72% 32%, 44% 74%, 18% 36%, 0 82%);
 }
 
 .jagged-divider.top-purple::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: var(--purple-royal);
-  clip-path: polygon(0 82%, 18% 36%, 44% 74%, 72% 32%, 100% 70%, 100% 100%, 0 100%);
+  inset: -1px 0 0 0;
+  background: var(--purple-abyss);
+  clip-path: polygon(0 0, 100% 0, 100% 48%, 72% 8%, 44% 52%, 18% 12%, 0 60%);
 }
 
 .jagged-divider.bottom-purple {
-  background: var(--purple-abyss);
+  margin-top: -36px;
 }
 
 .jagged-divider.bottom-purple::before {
   content: '';
   position: absolute;
-  inset: 0;
+  inset: 0 0 -1px 0;
   background: var(--yellow-pop);
-  clip-path: polygon(0 0, 100% 0, 100% 52%, 75% 92%, 42% 48%, 16% 88%, 0 42%);
+  clip-path: polygon(0 18%, 16% 64%, 42% 24%, 75% 68%, 100% 28%, 100% 100%, 0 100%);
 }
 
 .jagged-divider.bottom-purple::after {
   content: '';
   position: absolute;
-  inset: 0;
-  background: var(--purple-royal);
-  clip-path: polygon(0 0, 100% 0, 100% 28%, 75% 68%, 42% 24%, 16% 64%, 0 18%);
+  inset: 0 0 -1px 0;
+  background: var(--purple-abyss);
+  clip-path: polygon(0 42%, 16% 88%, 42% 48%, 75% 92%, 100% 52%, 100% 100%, 0 100%);
 }
 
 /* =========================================================
@@ -504,6 +496,7 @@ button {
 
 .section-purple {
   background-color: var(--purple-royal);
+  padding: 112px 0;
 }
 
 /* Signature subtle tilted logo watermark from the pitch deck */
@@ -516,17 +509,18 @@ button {
 .watermark-bg::before {
   content: '';
   position: absolute;
-  top: -180px;
-  right: 0;
-  bottom: 0;
-  left: -240px;
+  top: -440px;
+  right: -280px;
+  bottom: -220px;
+  left: -560px;
   z-index: 0;
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='180' viewBox='0 0 240 180'%3E%3Cg transform='rotate(-14 120 90)' fill='%233d1261' fill-opacity='0.38' font-family='sans-serif' font-weight='900'%3E%3Ctext x='18' y='66' font-size='20'%3Eわんすあぽんあ%3C/text%3E%3Ctext x='48' y='96' font-size='26'%3Eライド%3C/text%3E%3Ctext x='36' y='118' font-size='11' letter-spacing='2'%3Eonce upon a ride%3C/text%3E%3C/g%3E%3C/svg%3E");
-  background-size: 240px 180px;
+  background-image: url("assets/logo-watermark.png");
+  background-size: 280px 220px;
   background-repeat: repeat;
+  opacity: 0.34;
   will-change: transform;
-  animation: watermarkScroll 24s linear infinite;
+  animation: watermarkScroll 28s linear infinite;
 }
 
 .watermark-bg > * {
@@ -539,7 +533,7 @@ button {
     transform: translate3d(0, 0, 0);
   }
   to {
-    transform: translate3d(240px, 180px, 0);
+    transform: translate3d(280px, 220px, 0);
   }
 }
 
@@ -554,10 +548,6 @@ button {
     radial-gradient(circle at 20% 20%, rgba(120, 48, 180, 0.35), transparent 46%),
     radial-gradient(circle at 85% 75%, rgba(67, 180, 232, 0.2), transparent 45%),
     var(--purple-abyss);
-}
-
-.section-ticket {
-  background: linear-gradient(180deg, var(--purple-abyss) 0%, #2b0f47 100%);
 }
 
 .section-header {
@@ -928,6 +918,10 @@ button {
   line-height: 1.75;
 }
 
+.story-card-text:last-child {
+  margin-bottom: 0;
+}
+
 .text-red {
   color: var(--red-pop);
 }
@@ -940,39 +934,6 @@ button {
   padding: 2px 10px;
   border-radius: 8px;
   margin: 4px 0;
-}
-
-.world-mini-facts {
-  margin-top: 20px;
-  padding-top: 18px;
-  border-top: 2px dashed #d8cde5;
-  display: grid;
-  gap: 12px;
-}
-
-.mini-fact {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-  background: #f8f4ff;
-  padding: 12px;
-  border-radius: 12px;
-}
-
-.mini-fact-icon {
-  font-size: 1.5rem;
-}
-
-.mini-fact strong {
-  display: block;
-  font-size: 0.92rem;
-  color: #46196e;
-}
-
-.mini-fact p {
-  margin: 2px 0 0;
-  font-size: 0.84rem;
-  color: var(--ink-soft);
 }
 
 /* Arcade Setup Schematic */
@@ -1108,8 +1069,8 @@ button {
    ========================================================= */
 .features-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 26px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
   margin-bottom: 44px;
 }
 
@@ -1178,8 +1139,8 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 22px 16px 14px;
+  gap: 8px;
+  padding: 36px 12px 14px;
   background: linear-gradient(135deg, #270e44 0%, #42186e 100%);
 }
 
@@ -1189,7 +1150,7 @@ button {
   color: var(--ink);
   border-radius: 14px;
   border: 2.5px solid var(--ink);
-  padding: 12px 10px;
+  padding: 10px 8px;
   text-align: center;
 }
 
@@ -1197,19 +1158,19 @@ button {
   display: inline-block;
   background: #6b2ca0;
   color: var(--white);
-  font-size: 0.72rem;
+  font-size: 0.68rem;
   font-weight: 900;
-  padding: 2px 10px;
+  padding: 2px 8px;
   border-radius: 999px;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .duel-badge-amber { background: #dc7600; }
-.duel-emoji { display: block; font-size: 2rem; margin: 4px 0; }
-.duel-panel p { margin: 0; font-size: 0.76rem; font-weight: 900; }
+.duel-emoji { display: block; font-size: 1.7rem; margin: 4px 0; }
+.duel-panel p { margin: 0; font-size: 0.72rem; font-weight: 900; }
 
 .duel-arrow {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 900;
   color: var(--yellow-pop);
 }
@@ -1219,7 +1180,7 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 36px 16px 14px;
+  padding: 40px 12px 12px;
   background: radial-gradient(circle at 50% 45%, #5b238c, #240c3a);
 }
 
@@ -1227,16 +1188,16 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
 }
 
 .coop-bubble {
   background: var(--white);
   color: var(--ink);
   font-family: var(--font-display);
-  font-size: 0.74rem;
+  font-size: 0.68rem;
   line-height: 1.3;
-  padding: 8px 10px;
+  padding: 7px 8px;
   border: 2.5px solid var(--ink);
   border-radius: 12px;
   box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.45);
@@ -1246,7 +1207,7 @@ button {
 .coop-p2 { transform: rotate(3deg); }
 
 .coop-monster {
-  font-size: 2.3rem;
+  font-size: 1.85rem;
   filter: drop-shadow(0 0 12px rgba(255, 225, 0, 0.4));
 }
 
@@ -1263,52 +1224,6 @@ button {
   padding: 4px 12px;
   border-radius: 999px;
   border: 2px solid var(--ink);
-}
-
-/* Feature 4 Scrub visual */
-.feature-media-scrub {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: linear-gradient(135deg, #2b1345, #4d1f73);
-}
-
-.scrub-mockup {
-  position: relative;
-  width: 240px;
-  height: 140px;
-  background: var(--parchment);
-  border: 6px solid #1b1326;
-  border-radius: 16px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.splat {
-  position: absolute;
-  border-radius: 50%;
-  opacity: 0.88;
-}
-
-.s1 { width: 88px; height: 88px; background: #ff4fd8; top: -16px; left: -12px; }
-.s2 { width: 96px; height: 96px; background: #30d5ff; bottom: -24px; right: 20px; }
-.s3 { width: 72px; height: 72px; background: #a2ff2e; top: 12px; right: -10px; }
-.s4 { width: 68px; height: 68px; background: #ffb800; bottom: 10px; left: 44px; }
-
-.scrub-text {
-  position: relative;
-  z-index: 2;
-  background: var(--white);
-  color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 1.15rem;
-  padding: 6px 16px;
-  border: 3px solid var(--ink);
-  border-radius: 12px;
-  transform: rotate(-6deg);
-  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.45);
 }
 
 .feature-body {
@@ -1355,147 +1270,6 @@ button {
   font-family: var(--font-display);
   font-size: clamp(1.05rem, 2.5vw, 1.45rem);
   white-space: nowrap;
-}
-
-/* =========================================================
-   Attraction Spec Boarding Ticket
-   ========================================================= */
-.ticket-card {
-  max-width: 920px;
-  margin: 0 auto;
-  background: var(--parchment);
-  color: var(--ink);
-  border-radius: 24px;
-  border: 4px solid #f4c84c;
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.55);
-  display: grid;
-  grid-template-columns: 1fr 2px 240px;
-  overflow: hidden;
-}
-
-.ticket-main {
-  padding: 32px 34px;
-}
-
-.ticket-header {
-  border-bottom: 2px solid #d7c39a;
-  padding-bottom: 16px;
-  margin-bottom: 20px;
-}
-
-.ticket-issuer {
-  display: block;
-  font-size: 0.72rem;
-  font-weight: 900;
-  letter-spacing: 0.16em;
-  color: #7c49a8;
-  margin-bottom: 4px;
-}
-
-.ticket-title {
-  font-family: var(--font-display);
-  font-size: 1.85rem;
-  margin: 0 0 4px;
-  color: #2f144a;
-}
-
-.ticket-subtitle {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: #735a8a;
-}
-
-.spec-list {
-  margin: 0;
-  display: grid;
-  gap: 12px;
-}
-
-.spec-row {
-  display: grid;
-  grid-template-columns: 165px 1fr;
-  gap: 12px;
-  align-items: baseline;
-  padding-bottom: 10px;
-  border-bottom: 1px dashed #d8c6a0;
-}
-
-.spec-row:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
-}
-
-.spec-row dt {
-  font-size: 0.84rem;
-  font-weight: 900;
-  color: #6b2ca0;
-}
-
-.spec-row dd {
-  margin: 0;
-  font-size: 0.96rem;
-  font-weight: 700;
-}
-
-.status-pill {
-  display: inline-block;
-  background: #ffe100;
-  color: var(--ink);
-  border: 2px solid var(--ink);
-  border-radius: 999px;
-  padding: 2px 12px;
-  font-size: 0.82rem;
-  font-weight: 900;
-}
-
-.ticket-perforation {
-  background: repeating-linear-gradient(180deg, #b89e72 0 8px, transparent 8px 16px);
-}
-
-.ticket-stub {
-  background: #f3e4c3;
-  padding: 28px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  gap: 12px;
-}
-
-.stub-badge {
-  background: #5d228c;
-  color: var(--yellow-pop);
-  font-weight: 900;
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  padding: 5px 14px;
-  border-radius: 999px;
-}
-
-.stub-icon {
-  font-size: 2.5rem;
-}
-
-.stub-note {
-  margin: 0;
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: #4f3a63;
-}
-
-.stub-barcode {
-  width: 140px;
-  height: 36px;
-  background: repeating-linear-gradient(90deg, #22162e 0 3px, transparent 3px 5px, #22162e 5px 6px, transparent 6px 10px, #22162e 10px 14px, transparent 14px 16px);
-  opacity: 0.8;
-}
-
-.stub-code {
-  font-family: monospace;
-  font-weight: 700;
-  font-size: 0.82rem;
-  color: #5b486e;
 }
 
 /* =========================================================
@@ -1588,15 +1362,6 @@ button {
   .features-grid {
     grid-template-columns: 1fr;
   }
-
-  .ticket-card {
-    grid-template-columns: 1fr;
-  }
-
-  .ticket-perforation {
-    height: 2px;
-    background: repeating-linear-gradient(90deg, #b89e72 0 8px, transparent 8px 16px);
-  }
 }
 
 @media (max-width: 768px) {
@@ -1630,11 +1395,6 @@ button {
 
   .pc-only {
     display: none;
-  }
-
-  .spec-row {
-    grid-template-columns: 1fr;
-    gap: 2px;
   }
 
   .finale-text {
