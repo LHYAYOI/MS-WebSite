@@ -75,6 +75,10 @@ button {
   display: none !important;
 }
 
+.sp-only {
+  display: none;
+}
+
 /* =========================================================
    Navigation
    ========================================================= */
@@ -1192,6 +1196,10 @@ html:not([lang="ja"]) .bubble-text {
 
   .pc-only {
     display: none;
+  }
+
+  .sp-only {
+    display: inline;
   }
 
   .finale-text {

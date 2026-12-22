@@ -32,7 +32,7 @@
       badgePlayers: '👥 マルチプレイ可能',
       badgeAges: '🏰 全年齢対象',
       conceptTitle:
-        '<span class="title-sub">コンセプトは……</span>タブレットで<span class="hl-yellow">魔導書</span>っぽいこと<span class="hl-yellow">全部</span>やる!!',
+        '<span class="title-sub">コンセプトは……</span>タブレットで<span class="hl-yellow">魔導書</span>っぽいこと<br class="sp-only" /><span class="hl-yellow">全部</span>やる!!',
       exp01Badge: '体験 01',
       exp01Eyebrow: '敵の弱点をその場で「見っけ！」',
       exp01Heading: '古き良き<span class="hl-underline">攻略本</span>体験！',
