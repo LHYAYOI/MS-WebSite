@@ -67,6 +67,7 @@
       finaleText: 'レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！',
       footerSub: '国際宇宙図書館 絵本アトラクション「わんすあぽんあライド」',
       footerTop: 'トップ',
+      footerUpdate: '<span class="update-lead">サイト情報随時更新中！</span><br />新情報をお楽しみに！',
       footerCopy: '© わんすあぽんあライド Project. All Rights Reserved.'
     },
 
@@ -125,6 +126,7 @@
       finaleText: 'Ride the rails all the way to the <span class="hl-yellow">deepest chamber</span>!',
       footerSub: 'International Space Library — Picture-Book Attraction "Once Upon a Ride"',
       footerTop: 'Top',
+      footerUpdate: '<span class="update-lead">Website Updates Coming Regularly!</span><br />Stay tuned for more exciting news!',
       footerCopy: '© Once Upon a Ride Project. All Rights Reserved.'
     },
 
@@ -183,6 +185,7 @@
       finaleText: 'Siga pelos trilhos até alcançar as <span class="hl-yellow">profundezas</span>!',
       footerSub: 'Biblioteca Espacial Internacional — Atração "Once Upon a Ride"',
       footerTop: 'Início',
+      footerUpdate: '<span class="update-lead">Site em constante atualização!</span><br />Fique ligado para mais novidades!',
       footerCopy: '© Once Upon a Ride Project. All Rights Reserved.'
     }
   };
