@@ -60,10 +60,10 @@
       point02Desc:
         '「弱点は……あのページのジュモンだ！」――オバケ大全で特徴や弱点を見つけ、ジュモン大全でルーンを描いたら、放つ方向をなぞってフィールドやオバケに発射しよう！',
       bubbleShiraberu: '僕が<br />このカベ？を<br />調べる!!',
-      bubbleMakasete: 'オッケー！<br />防壁のルーンで<br />守りは任せて！',
+      bubbleMakasete: 'オッケー！<br />攻撃の準備を<br />しとくよ！',
       point03Heading: '敵が出たら2人で役割分担！',
       point03Desc:
-        '1人が文献で敵の正体や攻略法を調べ、もう1人が防壁のルーンで身を守る――！ マルチプレイだからこそ生まれる、とっさの掛け合いと協力プレイが最高に熱い！',
+        '1人が文献で敵の正体や弱点を調べ、もう1人がジュモン大全で攻撃の準備をする――！ マルチプレイだからこそ生まれる、とっさの掛け合いと協力プレイが最高に熱い！',
       finaleText: 'レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！',
       footerSub: '国際宇宙図書館 絵本アトラクション「わんすあぽんあライド」',
       footerTop: 'トップ',
@@ -118,10 +118,10 @@
       point02Desc:
         '"Its weakness is... that spell on page 4!" Discover each ghost\'s traits in the Ghost Compendium, draw the matching rune in the Spell Compendium, and swipe to fire straight at your target!',
       bubbleShiraberu: 'I\'ll look up<br />this weird<br />wall!!',
-      bubbleMakasete: 'Got it!<br />I\'ll cast a<br />shield rune!',
+      bubbleMakasete: 'Got it!<br />I\'ll prep an<br />attack spell!',
       point03Heading: 'Split Roles When Foes Appear!',
       point03Desc:
-        'One player flips through the book to uncover the enemy\'s weakness while the other raises a barrier rune to defend! Split-second teamwork makes multiplayer co-op an absolute blast!',
+        'One player flips through the book to uncover the enemy\'s identity and weakness while the other preps an attack in the Spell Compendium! Split-second teamwork makes multiplayer co-op an absolute blast!',
       finaleText: 'Ride the rails all the way to the <span class="hl-yellow">deepest chamber</span>!',
       footerSub: 'International Space Library — Picture-Book Attraction "Once Upon a Ride"',
       footerTop: 'Top',
@@ -176,10 +176,10 @@
       point02Desc:
         '"A fraqueza está... no feitiço daquela página!" Descubra as pistas no Guia de Fantasmas, desenhe a runa no Livro de Feitiços e deslize na direção do alvo para disparar!',
       bubbleShiraberu: 'Eu pesquiso<br />esta parede<br />estranha!!',
-      bubbleMakasete: 'Beleza!<br />Eu protejo com<br />a runa de escudo!',
+      bubbleMakasete: 'Beleza!<br />Vou preparar<br />um ataque!',
       point03Heading: 'Dividam funções quando surgirem inimigos!',
       point03Desc:
-        'Enquanto um jogador folheia o livro para descobrir a fraqueza do inimigo, o outro levanta a runa de barreira para defender! O trabalho em equipe no modo multijogador deixa tudo ainda mais emocionante!',
+        'Enquanto um jogador consulta o livro para descobrir a identidade e a fraqueza do inimigo, o outro prepara o ataque no Livro de Feitiços! O trabalho em equipe no modo multijogador deixa tudo ainda mais emocionante!',
       finaleText: 'Siga pelos trilhos até alcançar as <span class="hl-yellow">profundezas</span>!',
       footerSub: 'Biblioteca Espacial Internacional — Atração "Once Upon a Ride"',
       footerTop: 'Início',
@@ -224,7 +224,7 @@
       if (textEl) {
         const key = textEl.getAttribute('data-i18n-html');
         if (key && key in dict) {
-          img.setAttribute('alt', dict[key].replace(/<br\s*\/?>/gi, ' '));
+          img.setAttribute('alt', dict[key].replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ''));
         }
       }
     });
