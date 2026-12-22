@@ -21,7 +21,7 @@
       navWorld: '世界観',
       navHowto: 'あそびかた',
       teamName: 'チーム419',
-      heroEyebrow: '国際宇宙図書館・新作絵本アトラクション「くらいおうちへようこそ」',
+      heroEyebrow: '国際宇宙図書館・新作絵本アトラクション「わんすあぽんあライド」',
       heroTitleSub: 'ONCE UPON A RIDE',
       heroTitleMain:
         '<span class="logo-c1">わ</span><span class="logo-c2">ん</span><span class="logo-c3">す</span><span class="logo-c4">あ</span><span class="logo-c5">ぽ</span><span class="logo-c6">ん</span><span class="logo-c7">あ</span><span class="logo-ride">ライド</span>',
@@ -51,16 +51,11 @@
       worldCardTitle: '<span class="hand-icon">☞</span> 国際宇宙図書館とは？',
       worldCardP1: '<strong class="text-red">本離れ解消施策</strong>を毎月展開する、宇宙に浮かぶ超ド級巨大図書館。',
       worldCardP2:
-        '最新の目玉企画として、絵本の中をそのまま駆け抜ける新しい絵本アトラクション<br /><strong class="text-red story-highlight">「くらいおうちへようこそ」</strong><br />がスタートし、いま銀河じゅうで好評を博している――。',
+        '最新の目玉企画として、絵本の中をそのまま駆け抜ける新しい絵本アトラクション<br /><strong class="text-red story-highlight">「わんすあぽんあライド」</strong><br />がスタートし、いま銀河じゅうで好評を博している――。',
       howtoTitle: '<span class="hl-yellow">あそびかた</span> &amp; アトラクションの魅力',
-      bubbleKansho: '少しだけ<br />本の世界に<br />干渉できるぞ！',
       point01Heading: 'コースは自動で進行！',
       point01Desc:
         '絵本の世界に敷かれたレールに乗って、ライドが自動で進んでいきます。ただ見るだけじゃない、目の前の仕掛けやオバケに魔法で干渉しながら進む、臨場感たっぷりのライド体験！',
-      duelBadge1: 'オバケ大全',
-      duelText1: '解決の糸口を探して…',
-      duelBadge2: 'ジュモン大全',
-      duelText2: 'ルーンを描いて発射！',
       point02Heading: '調べて、描いて、狙い撃つ！',
       point02Desc:
         '「弱点は……あのページのジュモンだ！」――オバケ大全で特徴や弱点を見つけ、ジュモン大全でルーンを描いたら、放つ方向をなぞってフィールドやオバケに発射しよう！',
@@ -69,9 +64,8 @@
       point03Heading: '敵が出たら2人で役割分担！',
       point03Desc:
         '1人が文献で敵の正体や攻略法を調べ、もう1人が防壁のルーンで身を守る――！ マルチプレイだからこそ生まれる、とっさの掛け合いと協力プレイが最高に熱い！',
-      finaleText: '🛤️ レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！',
-      footerLogo: '📖 わんすあぽんあライド',
-      footerSub: '国際宇宙図書館 絵本アトラクション「くらいおうちへようこそ」',
+      finaleText: 'レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！',
+      footerSub: '国際宇宙図書館 絵本アトラクション「わんすあぽんあライド」',
       footerTop: 'トップ',
       footerCopy: '© わんすあぽんあライド Project. All Rights Reserved.'
     },
@@ -84,7 +78,7 @@
       navWorld: 'World',
       navHowto: 'How to Play',
       teamName: 'Team 419',
-      heroEyebrow: 'International Space Library — New Picture-Book Ride "Welcome to the Dark House"',
+      heroEyebrow: 'International Space Library — New Picture-Book Ride "Once Upon a Ride"',
       heroTitleSub: 'わんすあぽんあライド',
       heroTitleMain:
         '<span class="logo-c1">O</span><span class="logo-c2">N</span><span class="logo-c3">C</span><span class="logo-c4">E</span> <span class="logo-c5">U</span><span class="logo-c6">P</span><span class="logo-c1">O</span><span class="logo-c3">N</span> <span class="logo-c7">A</span> <span class="logo-ride">RIDE</span>',
@@ -115,16 +109,11 @@
       worldCardP1:
         'A colossal library drifting through outer space, launching bold monthly events to <strong class="text-red">bring back the joy of reading</strong>.',
       worldCardP2:
-        'Its newest headline attraction — a thrilling ride that plunges guests straight into a storybook —<br /><strong class="text-red story-highlight">"Welcome to the Dark House"</strong><br />has just opened and is taking the whole galaxy by storm...',
+        'Its newest headline attraction — a thrilling ride that plunges guests straight into a storybook —<br /><strong class="text-red story-highlight">"Once Upon a Ride"</strong><br />has just opened and is taking the whole galaxy by storm...',
       howtoTitle: '<span class="hl-yellow">How to Play</span> &amp; Ride Highlights',
-      bubbleKansho: 'Interact with<br />the storybook<br />world!',
       point01Heading: 'An Automated Track Ride!',
       point01Desc:
         'Your ride glides automatically along rails laid right through a picture book. Don\'t just sit back and watch—use magic to trigger contraptions and take on ghosts right in front of you!',
-      duelBadge1: 'Ghost Guide',
-      duelText1: 'Find the clue...',
-      duelBadge2: 'Spell Book',
-      duelText2: 'Trace & fire!',
       point02Heading: 'Look Up, Trace & Aim!',
       point02Desc:
         '"Its weakness is... that spell on page 4!" Discover each ghost\'s traits in the Ghost Compendium, draw the matching rune in the Spell Compendium, and swipe to fire straight at your target!',
@@ -133,9 +122,8 @@
       point03Heading: 'Split Roles When Foes Appear!',
       point03Desc:
         'One player flips through the book to uncover the enemy\'s weakness while the other raises a barrier rune to defend! Split-second teamwork makes multiplayer co-op an absolute blast!',
-      finaleText: '🛤️ Ride the rails all the way to the <span class="hl-yellow">deepest chamber</span>!',
-      footerLogo: '📖 Once Upon a Ride',
-      footerSub: 'International Space Library — Picture-Book Attraction "Welcome to the Dark House"',
+      finaleText: 'Ride the rails all the way to the <span class="hl-yellow">deepest chamber</span>!',
+      footerSub: 'International Space Library — Picture-Book Attraction "Once Upon a Ride"',
       footerTop: 'Top',
       footerCopy: '© Once Upon a Ride Project. All Rights Reserved.'
     },
@@ -148,7 +136,7 @@
       navWorld: 'Mundo',
       navHowto: 'Como Jogar',
       teamName: 'Equipe 419',
-      heroEyebrow: 'Biblioteca Espacial Internacional — Nova Atração "Bem-vindos à Casa Escura"',
+      heroEyebrow: 'Biblioteca Espacial Internacional — Nova Atração "Once Upon a Ride"',
       heroTitleSub: 'わんすあぽんあライド',
       heroTitleMain:
         '<span class="logo-c1">O</span><span class="logo-c2">N</span><span class="logo-c3">C</span><span class="logo-c4">E</span> <span class="logo-c5">U</span><span class="logo-c6">P</span><span class="logo-c1">O</span><span class="logo-c3">N</span> <span class="logo-c7">A</span> <span class="logo-ride">RIDE</span>',
@@ -179,16 +167,11 @@
       worldCardP1:
         'Uma biblioteca gigantesca flutuando no espaço que lança eventos mensais para <strong class="text-red">aproximar as pessoas da leitura</strong>.',
       worldCardP2:
-        'Sua mais nova atração principal — um passeio incrível que mergulha os visitantes direto dentro de um livro ilustrado —<br /><strong class="text-red story-highlight">"Bem-vindos à Casa Escura"</strong><br />acabou de estrear e já é sucesso em toda a galáxia...',
+        'Sua mais nova atração principal — um passeio incrível que mergulha os visitantes direto dentro de um livro ilustrado —<br /><strong class="text-red story-highlight">"Once Upon a Ride"</strong><br />acabou de estrear e já é sucesso em toda a galáxia...',
       howtoTitle: '<span class="hl-yellow">Como Jogar</span> &amp; Destaques da Atração',
-      bubbleKansho: 'Interaja com o<br />mundo do livro<br />ilustrado!',
       point01Heading: 'O percurso avança automaticamente!',
       point01Desc:
         'O carrinho desliza sozinho pelos trilhos dentro do mundo do livro ilustrado. Mas você não vai só assistir — use magia para interagir com mecanismos e fantasmas bem diante dos seus olhos!',
-      duelBadge1: 'Guia de Fantasmas',
-      duelText1: 'Encontre a pista...',
-      duelBadge2: 'Livro de Feitiços',
-      duelText2: 'Trace e dispare!',
       point02Heading: 'Pesquise, desenhe e mire!',
       point02Desc:
         '"A fraqueza está... no feitiço daquela página!" Descubra as pistas no Guia de Fantasmas, desenhe a runa no Livro de Feitiços e deslize na direção do alvo para disparar!',
@@ -197,9 +180,8 @@
       point03Heading: 'Dividam funções quando surgirem inimigos!',
       point03Desc:
         'Enquanto um jogador folheia o livro para descobrir a fraqueza do inimigo, o outro levanta a runa de barreira para defender! O trabalho em equipe no modo multijogador deixa tudo ainda mais emocionante!',
-      finaleText: '🛤️ Siga pelos trilhos até alcançar as <span class="hl-yellow">profundezas</span>!',
-      footerLogo: '📖 Once Upon a Ride',
-      footerSub: 'Biblioteca Espacial Internacional — Atração "Bem-vindos à Casa Escura"',
+      finaleText: 'Siga pelos trilhos até alcançar as <span class="hl-yellow">profundezas</span>!',
+      footerSub: 'Biblioteca Espacial Internacional — Atração "Once Upon a Ride"',
       footerTop: 'Início',
       footerCopy: '© Once Upon a Ride Project. All Rights Reserved.'
     }

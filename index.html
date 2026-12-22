@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261221" />
+  <link rel="stylesheet" href="styles.css?v=20261222" />
 </head>
 <body>
   <!-- ========== Floating Navigation ========== -->
@@ -48,7 +48,7 @@
       <div class="hero-content container">
         <div class="hero-eyebrow">
           <span class="spark-dot">✦</span>
-          <span data-i18n="heroEyebrow">国際宇宙図書館・新作絵本アトラクション「くらいおうちへようこそ」</span>
+          <span data-i18n="heroEyebrow">国際宇宙図書館・新作絵本アトラクション「わんすあぽんあライド」</span>
           <span class="spark-dot">✦</span>
         </div>
 
@@ -148,7 +148,7 @@
         <div class="world-layout">
           <div class="world-artwork reveal">
             <div class="ornate-frame">
-              <img src="assets/space-library.jpg" alt="宇宙に浮かぶ本の形をした超ド級巨大図書館・国際宇宙図書館" />
+              <img src="assets/SpaceShip.png" alt="宇宙に浮かぶ本の形をした超ド級巨大図書館・国際宇宙図書館" />
               <div class="frame-caption">
                 <span class="caption-badge">SPOT</span>
                 <span data-i18n="worldCaption">宇宙に浮かぶ超ド級巨大図書館「国際宇宙図書館」</span>
@@ -166,7 +166,7 @@
             </p>
             <p class="story-card-text" data-i18n-html="worldCardP2">
               最新の目玉企画として、絵本の中をそのまま駆け抜ける新しい絵本アトラクション<br />
-              <strong class="text-red story-highlight">「くらいおうちへようこそ」</strong><br />
+              <strong class="text-red story-highlight">「わんすあぽんあライド」</strong><br />
               がスタートし、いま銀河じゅうで好評を博している――。
             </p>
           </div>
@@ -191,11 +191,7 @@
           <article class="feature-card reveal">
             <div class="feature-step">POINT 01</div>
             <div class="feature-media">
-              <img src="assets/ride-tunnel.jpg" alt="自動進行するライドアトラクションのレール" class="feature-bg-img" />
-              <div class="bubble-wrap feature-bubble-img bubble-kansho">
-                <img src="assets/bubbles/bubble_06_kansho.png" data-ja-src="assets/bubbles/bubble_06_kansho.png" data-blank-src="assets/bubbles/blank_06_kansho.png" alt="少しだけ 本の世界に 干渉できるぞ！" />
-                <span class="bubble-text" data-i18n-html="bubbleKansho" aria-hidden="true"></span>
-              </div>
+              <img src="assets/interact.png" alt="自動進行するライドアトラクションのレール" class="feature-bg-img" />
             </div>
             <div class="feature-body">
               <h3 data-i18n="point01Heading">コースは自動で進行！</h3>
@@ -209,16 +205,12 @@
           <article class="feature-card reveal">
             <div class="feature-step">POINT 02</div>
             <div class="feature-media feature-media-duel">
-              <div class="duel-panel duel-left">
-                <span class="duel-badge" data-i18n="duelBadge1">オバケ大全</span>
-                <span class="duel-emoji">🔍👻</span>
-                <p data-i18n="duelText1">解決の糸口を探して…</p>
+              <div class="duel-tablet duel-left">
+                <img src="assets/tablet-ghost.png" alt="オバケ大全のタブレット画面" />
               </div>
-              <div class="duel-arrow">➔</div>
-              <div class="duel-panel duel-right">
-                <span class="duel-badge duel-badge-amber" data-i18n="duelBadge2">ジュモン大全</span>
-                <span class="duel-emoji">✍️🔥</span>
-                <p data-i18n="duelText2">ルーンを描いて発射！</p>
+              <div class="duel-arrow" aria-hidden="true">➔</div>
+              <div class="duel-tablet duel-right">
+                <img src="assets/tablet-shoot-water.png" alt="ジュモン大全で水魔法を放つタブレット画面" />
               </div>
             </div>
             <div class="feature-body">
@@ -233,21 +225,16 @@
           <article class="feature-card reveal">
             <div class="feature-step">POINT 03</div>
             <div class="feature-media feature-media-coop">
-              <div class="coop-scene">
-                <div class="bubble-wrap coop-bubble-img coop-p1 bubble-shiraberu">
-                  <img src="assets/bubbles/bubble_07_shiraberu.png" data-ja-src="assets/bubbles/bubble_07_shiraberu.png" data-blank-src="assets/bubbles/blank_07_shiraberu.png" alt="僕が このカベ？を 調べる!!" />
-                  <span class="bubble-text" data-i18n-html="bubbleShiraberu" aria-hidden="true"></span>
-                </div>
-                <div class="coop-monster" aria-hidden="true">🧱👀</div>
-                <div class="bubble-wrap coop-bubble-img coop-p2 bubble-makasete">
-                  <img src="assets/bubbles/bubble_08_makasete.png" data-ja-src="assets/bubbles/bubble_08_makasete.png" data-blank-src="assets/bubbles/blank_08_makasete.png" alt="オッケー！ 防壁のルーンで 守りは任せて！" />
-                  <span class="bubble-text" data-i18n-html="bubbleMakasete" aria-hidden="true"></span>
-                </div>
+              <img src="assets/Wall.png" alt="ロウのカベ" class="coop-wall-img" />
+              <div class="bubble-wrap coop-bubble-img coop-p1 bubble-shiraberu">
+                <img src="assets/bubbles/bubble_07_shiraberu.png" data-ja-src="assets/bubbles/bubble_07_shiraberu.png" data-blank-src="assets/bubbles/blank_07_shiraberu.png" alt="僕が このカベ？を 調べる!!" />
+                <span class="bubble-text" data-i18n-html="bubbleShiraberu" aria-hidden="true"></span>
               </div>
-              <div class="coop-hands">
-                <span class="coop-book">📖 P1</span>
-                <span class="coop-book">📖 P2</span>
+              <div class="bubble-wrap coop-bubble-img coop-p2 bubble-makasete">
+                <img src="assets/bubbles/bubble_08_makasete.png" data-ja-src="assets/bubbles/bubble_08_makasete.png" data-blank-src="assets/bubbles/blank_08_makasete.png" alt="オッケー！ 防壁のルーンで 守りは任せて！" />
+                <span class="bubble-text" data-i18n-html="bubbleMakasete" aria-hidden="true"></span>
               </div>
+              <img src="assets/tablets-coop.png" alt="役割分担で操作する2台のタブレット" class="coop-tablets-img" />
             </div>
             <div class="feature-body">
               <h3 data-i18n="point03Heading">敵が出たら2人で役割分担！</h3>
@@ -261,7 +248,7 @@
         <div class="finale-banner reveal">
           <div class="rail-track" aria-hidden="true"></div>
           <p class="finale-text" data-i18n-html="finaleText">
-            🛤️ レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！
+            レールを進んで……<span class="hl-yellow">最深部</span>を目指そう！
           </p>
           <div class="rail-track" aria-hidden="true"></div>
         </div>
@@ -274,8 +261,10 @@
     <div class="footer-rail" aria-hidden="true"></div>
     <div class="container footer-inner">
       <div class="footer-brand">
-        <div class="footer-logo" data-i18n="footerLogo">📖 わんすあぽんあライド</div>
-        <p class="footer-sub" data-i18n="footerSub">国際宇宙図書館 絵本アトラクション「くらいおうちへようこそ」</p>
+        <a href="#top" class="footer-logo-link" aria-label="わんすあぽんあライド トップへ">
+          <img src="assets/logo-header.png" alt="わんすあぽんあライド" class="footer-logo-img" />
+        </a>
+        <p class="footer-sub" data-i18n="footerSub">国際宇宙図書館 絵本アトラクション「わんすあぽんあライド」</p>
       </div>
       <div class="footer-links">
         <a href="#top" data-i18n="footerTop">トップ</a>
@@ -287,6 +276,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=20261221"></script>
+  <script src="script.js?v=20261222"></script>
 </body>
 </html>
